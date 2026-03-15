@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Philippine Tourist Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Philippine Tourist Guide</h1>
+    <nav>
+      <ul>
+        <li><a href="#spots">Tourist Spots</a></li>
+        <li><a href="#search">Search</a></li>
+        <li><a href="#favorites">Favorites</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to the Tourist Spots of the Philippines</h2>
+    <p>Discover Luzon, Visayas, and Mindanao — explore destinations, tips, and more.</p>
+  </section>
+
+  <!-- Search Section -->
+  <section id="search" class="search">
+    <h2>Search Destinations</h2>
+    <input type="text" placeholder="Enter a place...">
+    <button>Search</button>
+    <h3>Filter by Region</h3>
+    <select id="regionFilter">
+      <option value="all">All</option>
+      <option value="Luzon">Luzon</option>
+      <option value="Visayas">Visayas</option>
+      <option value="Mindanao">Mindanao</option>
+    </select>
+  </section>
+
+  <!-- Details Box -->
+  <section id="detailsBox"></section>
+
+  <!-- Favorites Section -->
+  <section id="favorites" class="favorites">
+    <h2>My Favorite Destinations</h2>
+    <p>Save your favorite spots here for easy planning.</p>
+  </section>
+
+  <!-- Tourist Spots Section -->
+  <section id="spots" class="spots">
+    <h2>Popular Tourist Spots</h2>
+
+    <!-- Luzon -->
+    <div class="card" data-region="Luzon"><img src="volcano.jpg" alt="Mayon Volcano" class="spot-img"><h3>Mayon Volcano</h3><p>📍 Albay, Bicol</p></div>
+    <div class="card" data-region="Luzon"><img src="banaue.jpg" alt="Banaue Rice Terraces" class="spot-img"><h3>Banaue Rice Terraces</h3><p>📍 Ifugao</p></div>
+    <div class="card" data-region="Luzon"><img src="intra.jpg" alt="Intramuros" class="spot-img"><h3>Intramuros</h3><p>📍 Manila</p></div>
+    <div class="card" data-region="Luzon"><img src="vigan.jpg" alt="Vigan City" class="spot-img"><h3>Vigan City</h3><p>📍 Ilocos Sur</p></div>
+    <div class="card" data-region="Luzon"><img src="baguio.jpg" alt="Baguio City" class="spot-img"><h3>Baguio City</h3><p>📍 Benguet</p></div>
+    <div class="card" data-region="Luzon"><img src="hundred.jpg" alt="Hundred Islands" class="spot-img"><h3>Hundred Islands</h3><p>📍 Pangasinan</p></div>
+    <div class="card" data-region="Luzon"><img src="pulag.jpg" alt="Mount Pulag" class="spot-img"><h3>Mount Pulag</h3><p>📍 Benguet</p></div>
+    <div class="card" data-region="Luzon"><img src="pagsanjan.jpg" alt="Pagsanjan Falls" class="spot-img"><h3>Pagsanjan Falls</h3><p>📍 Laguna</p></div>
+    <div class="card" data-region="Luzon"><img src="corregidor.jpg" alt="Corregidor Island" class="spot-img"><h3>Corregidor Island</h3><p>📍 Cavite</p></div>
+    <div class="card" data-region="Luzon"><img src="pagudpud.jpg" alt="Pagudpud Beaches" class="spot-img"><h3>Pagudpud Beaches</h3><p>📍 Ilocos Norte</p></div>
+
+    <!-- Visayas -->
+    <div class="card" data-region="Visayas"><img src="choco.jpg" alt="Chocolate Hills" class="spot-img"><h3>Chocolate Hills</h3><p>📍 Bohol</p></div>
+    <div class="card" data-region="Visayas"><img src="boracay.jpg" alt="Boracay White Beach" class="spot-img"><h3>Boracay White Beach</h3><p>📍 Aklan</p></div>
+    <div class="card" data-region="Visayas"><img src="mactan.jpg" alt="Mactan Island" class="spot-img"><h3>Mactan Island</h3><p>📍 Cebu</p></div>
+    <div class="card" data-region="Visayas"><img src="malapascua.jpg" alt="Malapascua Island" class="spot-img"><h3>Malapascua Island</h3><p>📍 Cebu</p></div>
+    <div class="card" data-region="Visayas"><img src="kawasan.jpg" alt="Kawasan Falls" class="spot-img"><h3>Kawasan Falls</h3><p>📍 Cebu</p></div>
+    <div class="card" data-region="Visayas"><img src="magellan.jpg" alt="Magellan’s Cross" class="spot-img"><h3>Magellan’s Cross</h3><p>📍 Cebu City</p></div>
+    <div class="card" data-region="Visayas"><img src="gigantes.jpg" alt="Gigantes Islands" class="spot-img"><h3>Gigantes Islands</h3><p>📍 Iloilo</p></div>
+    <div class="card" data-region="Visayas"><img src="gigantes2.jpg" alt="Gigantes Lighthouse" class="spot-img"><h3>Gigantes Lighthouse</h3><p>📍 Iloilo</p></div>
+    <div class="card" data-region="Visayas"><img src="ati.jpg" alt="Ati-Atihan Festival" class="spot-img"><h3>Ati-Atihan Festival</h3><p>📍 Kalibo, Aklan</p></div>
+    <div class="card" data-region="Visayas"><img src="bantayan.jpg" alt="Bantayan Island" class="spot-img"><h3>Bantayan Island</h3><p>📍 Cebu</p></div>
+
+    <!-- Mindanao -->
+    <div class="card" data-region="Mindanao"><img src="apo.jpg" alt="Mount Apo" class="spot-img"><h3>Mount Apo</h3><p>📍 Davao</p></div>
+    <div class="card" data-region="Mindanao"><img src="siargao.jpg" alt="Siargao Island" class="spot-img"><h3>Siargao Island</h3><p>📍 Surigao del Norte</p></div>
+    <div class="card" data-region="Mindanao"><img src="camiguin.jpg" alt="Camiguin Island" class="spot-img"><h3>Camiguin Island</h3><p>📍 Northern Mindanao</p></div>
+    <div class="card" data-region="Mindanao"><img src="samal.jpg" alt="Samal Island" class="spot-img"><h3>Samal Island</h3><p>📍 Davao del Norte</p></div>
+    <div class="card" data-region="Mindanao"><img src="tinuy an.jpg" alt="Tinuy-an Falls" class="spot-img"><h3>Tinuy-an Falls</h3><p>📍 Surigao del Sur</p></div>
+    <div class="card" data-region="Mindanao"><img src="maria.jpg" alt="Maria Cristina Falls" class="spot-img"><h3>Maria Cristina Falls</h3><p>📍 Iligan City</p></div> 
+    <div class="card" data-region="Mindanao"><img src="enchanted.jpg" alt="Enchanted River" class="spot-img"><h3>Echanted River</h3><p>📍 Surigao del Sur</p></div>
+    <div class="card" data-region="Mindanao"><img src="camiguin2.jpg" alt="White Island" class="spot-img"><h3>White Island</h3><p>📍 Mambajao,Camiguin</p></div>
+    <div class="card" data-region="Mindanao"><img src="sebu.jpg" alt="Lake Sebu" class="spot-img"><h3>Lake Sebu</h3><p>📍 South Cotabato</p></div>
+    <div class="card" data-region="Mindanao"><img src="ali.jpg" alt="Aliagwag Falls" class="spot-img"><h3>Aliwagwag Falls</h3><p>📍 Davao Oriental</p></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Philippine Tourist Guide</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
